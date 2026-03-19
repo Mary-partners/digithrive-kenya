@@ -1,0 +1,13 @@
+{
+  "name": "DigiThrive Kenya",
+  "short_name": "DigiThrive",
+  "description": "Business tools for women in agritech",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2D6A4F",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
